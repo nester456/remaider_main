@@ -25,7 +25,7 @@ channelIds: {
     "Kharkiv Alerts DRC": ["харків"],
     "Kherson Alerts DRC": ["херсонський район"],
     "Kyiv Alerts DRC": ["м київ"],
-    "Mykolaiv Alerts DRC": ["миколаївський район"],
+    "Mykolaiv Alerts DRC": ["м миколаїв"],
     "Shostka Alerts DRC": ["шосткинський район"],
     "Slovyansk Alerts DRC": ["краматорський район"],
     "Sumy Alerts DRC": ["сумський район"],
